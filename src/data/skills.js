@@ -1,0 +1,45 @@
+export const skills = [
+  {
+    category: "Frontend Development",
+    icon: "code",
+    items: [
+      "HTML5",
+      "CSS3",
+      "JavaScript (ES6+)",
+      "React.js",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "Bootstrap",
+      "EJS",
+    ],
+  },
+  {
+    category: "Backend & Databases",
+    icon: "server",
+    items: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Middlewares & Errors",
+      "MongoDB",
+      "SQL (MySQL)",
+      "DB Relationships",
+      "Auth & Authorization",
+    ],
+  },
+  {
+    category: "Core CS & Tools",
+    icon: "terminal",
+    items: [
+      "Java",
+      "Data Structures & Algorithms",
+      "OOPs",
+      "Git",
+      "GitHub",
+      "Terminal / CLI",
+      "VS Code",
+      "Postman",
+      "Vercel",
+    ],
+  },
+];
